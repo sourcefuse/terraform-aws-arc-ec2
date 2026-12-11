@@ -43,9 +43,9 @@ jobs:
           go-version: '1.24'
 
       - name: Set up Terraform
-        uses: hashicorp/setup-terraform@v2
+        uses: hashicorp/setup-terraform@v3
         with:
-          terraform_version: 1.5.7
+          terraform_version: 1.17.3
           terraform_wrapper: false
 
       - name: Create test directory and download go from S3
